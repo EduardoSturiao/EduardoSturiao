@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/horse-dark.gif">
-  <img src="assets/horse-light.gif" width="100%" alt="Animação em pontilhado de um cavalo galopando, com o rastro dos quadros anteriores">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/katana-dark.gif">
+  <img src="assets/katana-light.gif" width="100%" alt="Animação em estilo mangá de uma katana fincada no capim ao vento, sob a lua cheia">
 </picture>
 
 <h1>Oi 👋, eu sou o Eduardo Sturião</h1>
@@ -29,7 +29,7 @@ Crio APIs e sistemas web para pequenos negócios no Brasil.
 
 Sou o **Eduardo**, desenvolvedor freelancer e estudante de Análise e Desenvolvimento de Sistemas.
 
-Vim da **medicina veterinária** para a programação. Por isso o cavalo, e a serpente no servidor.
+Vim da **medicina veterinária** para a programação. Por isso a serpente no servidor.
 
 Trabalho principalmente com **Node.js, TypeScript e MongoDB**, e gosto de código fácil de mudar depois.
 

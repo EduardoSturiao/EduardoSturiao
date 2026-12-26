@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/horse-dark.gif">
-  <img src="assets/horse-light.gif" width="100%" alt="Halftone animation of a galloping horse leaving a trail of its previous frames">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/katana-dark.gif">
+  <img src="assets/katana-light.gif" width="100%" alt="Manga-style halftone animation of a katana planted in windblown grass under a full moon">
 </picture>
 
 <h1>Hi 👋, I'm Eduardo Sturião</h1>
