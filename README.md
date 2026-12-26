@@ -29,7 +29,7 @@ Building APIs and web systems for small businesses in Brazil.
 
 I'm **Eduardo**, a freelance developer from Brazil and a Systems Analysis and Development student.
 
-I came to code from **veterinary medicine**. That explains the horse, and the snake on the server.
+I came to code from **veterinary medicine**.
 
 I work mostly with **Node.js, TypeScript and MongoDB**, and I care about code that is easy to change later.
 
