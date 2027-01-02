@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/katana-dark.gif">
-  <img src="assets/katana-light.gif" width="100%" alt="Animação em estilo mangá de uma katana fincada no capim ao vento, sob a lua cheia">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mountain-dark.gif">
+  <img src="assets/mountain-light.gif" width="100%" alt="Animação em pontilhado de um pico nevado sob um céu estrelado, com névoa passando e uma estrela cadente">
 </picture>
 
 <h1>Oi 👋, eu sou o Eduardo Sturião</h1>

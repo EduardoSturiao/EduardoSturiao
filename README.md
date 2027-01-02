@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/katana-dark.gif">
-  <img src="assets/katana-light.gif" width="100%" alt="Manga-style halftone animation of a katana planted in windblown grass under a full moon">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mountain-dark.gif">
+  <img src="assets/mountain-light.gif" width="100%" alt="Halftone animation of a snowy mountain peak under a starry sky, with drifting mist and a shooting star">
 </picture>
 
 <h1>Hi 👋, I'm Eduardo Sturião</h1>
